@@ -1,30 +1,24 @@
-**Student:** [LetaoLi]  
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+# Letao Li – GIS Portfolio
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## About
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+I am a graduate student in Natural Resources at the University of Arizona, with a master's degree in Landscape Architecture from Peking University. My research interests include GIS, remote sensing, landscape ecology, hydrology, and environmental planning.
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
+## Projects
 
-## Usage
-To run the hello script:
-python scripts/hello.py
+Links to course projects will be added as part of this assignment.
+
+## Skills
+
+- QGIS and ArcGIS Pro
+- Python and geospatial data analysis
+- PostgreSQL and PostGIS
+- Remote sensing and spatial analysis
+- UAV mapping and image processing
+- HTML, CSS, and JavaScript
+- Leaflet and interactive web mapping
+- Git and GitHub
+
+## Contact
+
+- GitHub: https://github.com/LetaoLi1998
